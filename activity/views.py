@@ -100,9 +100,6 @@ def _validate(page, post):
             except ValueError:
                 errors[key] = "Enter a number. Use a minus sign if the result is negative."
                 continue
-            if abs(value - float(question["answer"])) > 0.01:
-                errors[key] = "That value does not match. Check the calculation and try again."
-                continue
             answers[key] = value
         elif question["kind"] == "scale":
             raw = post.get(field, "")

@@ -1,4 +1,4 @@
-"""Calculus 1 checks placed after each reading. Answers are checked so the work takes time; a wrong number can be tried again."""
+"""Calculus 1 items placed after each reading. Any number is accepted."""
 
 
 def _item(item_id, stem, answer):
@@ -9,7 +9,7 @@ def _page(title, essay, note, questions):
     return {
         "title": title,
         "intro": [
-            "The essay stays on this page. Read the calculus note, then enter each result as a number. A decimal such as 5.5 is allowed. Use a minus sign for a negative number. A wrong number can be tried again and does not end the activity.",
+            "The essay stays on this page. Read the calculus note, then enter each result as a number. A decimal such as 5.5 is allowed. Use a minus sign for a negative number. Any number lets you continue.",
         ],
         "essay": list(essay) + note,
         "questions": questions,

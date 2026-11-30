@@ -146,7 +146,40 @@ def activity_pages():
                 "essay": section["essay"] if index == 1 else [],
                 "questions": chunk,
             })
-    return attach(pages)
+    return _insert_attention(attach(pages))
+
+
+def _attention(item_id, stem, labels, correct):
+    return {
+        "id": item_id,
+        "kind": "radio",
+        "stem": stem,
+        "options": [{"value": str(index), "label": label} for index, label in enumerate(labels, start=1)],
+        "correct": str(correct),
+    }
+
+
+def _insert_attention(pages):
+    """Extra reading checks. Any option continues; the instructed option is recorded."""
+    items = {
+        "C1": (4, _attention("AT1", "To show that you are reading, please select Notebook.", ["Pencil", "Notebook", "Chalk"], 2)),
+        "C9": (3, _attention("AT2", "To show that you are reading, please select Pause.", ["Start", "Save", "Pause"], 3)),
+        "R1": (4, _attention("AT3", "To show that you are reading, please select Blue.", ["Red", "Blue", "Green"], 2)),
+        "H1": (4, _attention("AT4", "To show that you are reading, please select Circle.", ["Square", "Triangle", "Circle"], 3)),
+        "W1": (4, _attention("AT5", "To show that you are reading, please select Seven.", ["Five", "Six", "Seven", "Eight"], 3)),
+        "RC1": (4, _attention("AT6", "To show that you are reading, please select Derivative.", ["Integral", "Derivative", "Limit"], 2)),
+        "HC1": (4, _attention("AT7", "To show that you are reading, please select Zero.", ["One", "Zero", "Two"], 2)),
+        "WC1": (4, _attention("AT8", "To show that you are reading, please select Pages.", ["Hours", "Pages", "Points"], 2)),
+        "S1": (6, _attention("AT9", "To show that you are reading, please select Left.", ["Left", "Right", "Middle"], 1)),
+        "D1": (4, _attention("AT10", "To show that you are reading, please select April.", ["March", "April", "May"], 2)),
+    }
+    for page in pages:
+        ids = [question["id"] for question in page["questions"]]
+        for marker, (index, question) in items.items():
+            if marker in ids:
+                page["questions"].insert(min(index, len(page["questions"])), question)
+                INSTRUCTION_KEYS[question["id"]] = question["correct"]
+    return pages
 
 
 def question_count():
