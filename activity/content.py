@@ -1,5 +1,7 @@
 """Read the IRB alternative-activity HTML without modifying it."""
 
+from activity.calculus import attach
+
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -144,7 +146,7 @@ def activity_pages():
                 "essay": section["essay"] if index == 1 else [],
                 "questions": chunk,
             })
-    return pages
+    return attach(pages)
 
 
 def question_count():

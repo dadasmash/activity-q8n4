@@ -62,7 +62,9 @@
     <div class="q">
       <p class="stem"><span class="qid">{{ question.id }}</span> {{ question.stem }}</p>
       {% if question.error %}<p class="error">{{ question.error }}</p>{% endif %}
-      {% if question.kind == "age" %}
+      {% if question.kind == "calc" %}
+      <label>Answer <input type="text" inputmode="decimal" name="q_{{ question.id }}" value="{{ question.current|default:'' }}" autocomplete="off"></label>
+      {% elif question.kind == "age" %}
       <label>Age <input type="number" name="q_{{ question.id }}" min="{{ question.min }}" max="{{ question.max }}" value="{{ question.current|default:'' }}"></label> years
       {% elif question.kind == "scale" %}
       <div class="scale">

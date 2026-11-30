@@ -93,6 +93,17 @@ def _validate(page, post):
                 errors[key] = "Enter an age from %s to %s." % (question["min"], question["max"])
                 continue
             answers[key] = int(raw)
+        elif question["kind"] == "calc":
+            raw = (post.get(field) or "").strip().replace(" ", "")
+            try:
+                value = float(raw)
+            except ValueError:
+                errors[key] = "Enter a number. Use a minus sign if the result is negative."
+                continue
+            if abs(value - float(question["answer"])) > 0.01:
+                errors[key] = "That value does not match. Check the calculation and try again."
+                continue
+            answers[key] = value
         elif question["kind"] == "scale":
             raw = post.get(field, "")
             if raw not in {str(number) for number in range(1, 8)}:
@@ -130,6 +141,13 @@ def _display_page(page, saved, errors):
             item["options"] = [dict(option, selected=option["value"] in chosen) for option in question["options"]]
         elif question["kind"] == "radio":
             item["options"] = [dict(option, selected=str(option["value"]) == str(current)) for option in question["options"]]
+        elif question["kind"] == "calc":
+            if isinstance(current, float) and current.is_integer():
+                item["current"] = str(int(current))
+            elif current == "":
+                item["current"] = ""
+            else:
+                item["current"] = str(current)
         elif question["kind"] == "scale":
             item["points"] = [{"value": str(number), "selected": str(number) == str(current)} for number in range(1, 8)]
         shown["questions"].append(item)

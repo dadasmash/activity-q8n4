@@ -69,6 +69,8 @@ class FlowTests(TestCase):
                     payload["q_%s" % question["id"]] = "21"
                 elif question["kind"] == "scale":
                     payload["q_%s" % question["id"]] = "4"
+                elif question["kind"] == "calc":
+                    payload["q_%s" % question["id"]] = str(question["answer"])
                 else:
                     payload["q_%s" % question["id"]] = question["options"][0]["value"]
             response = self.client.post("/", payload)
