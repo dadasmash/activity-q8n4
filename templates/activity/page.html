@@ -18,9 +18,8 @@
   {% if session.status == "intro" %}
   <h1>Alternative activity for course credit</h1>
   <div class="banner">
-    <p>This questionnaire is the alternative activity for students who choose not to take part in the research study. It asks about online video games and then asks you to read three short essays: video games and sleep, video games and health, and video games and schoolwork. There are no pictures and no image choices. It is offered by Da Gong at SUNY Geneseo. Completing it earns the same 1 bonus point. At the end you will see a completion code to submit separately.</p>
+    <p>This questionnaire is the alternative activity for students who choose not to take part in the research study. It asks about online video games and then asks you to read three short essays: video games and sleep, video games and health, and video games and schoolwork. There are no pictures and no image choices. It is offered by Dr. Da Gong at SUNY Geneseo. Completing it earns the same 1 bonus point. At the end you will see a completion code to submit separately. This activity is separate from the candidate-selection survey. It does not show candidate portraits, policy choices, or image comparisons, and it does not save answers for use in the pilot research. However, answer quality will be recorded, and failing to meet the attention checks may result in not qualifying for the credit.</p>
   </div>
-  <p>This activity is separate from the candidate-selection survey. It does not show candidate portraits, policy choices, or image comparisons, and it does not save answers in the research survey.</p>
   <p><a class="back" href="{{ candidate_url }}">Return to the candidate-selection survey</a></p>
   <form method="post">{% csrf_token %}
     <button type="submit" name="nav" value="begin">Begin the alternative activity</button>
