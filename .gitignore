@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+staticfiles/
+.env
+local.env
+desktop.ini

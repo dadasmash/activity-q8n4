@@ -1,0 +1,103 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alternative activity — online video games</title>
+  <link rel="stylesheet" href="{% static 'activity.css' %}">
+</head>
+<body>
+<div class="shell">
+  {% if session.staff %}<p class="staff">Staff preview. This session is not a student completion and does not grant course credit.</p>{% endif %}
+  {% if session.status == "active" or session.status == "complete" %}
+  <p class="progress-label">Page {{ progress.done }} of {{ progress.total }}</p>
+  <progress max="{{ progress.total }}" value="{{ progress.done }}"></progress>
+  {% endif %}
+
+  {% if session.status == "intro" %}
+  <h1>Alternative activity for course credit</h1>
+  <div class="banner">
+    <p>This questionnaire is the alternative activity for students who choose not to take part in the research study. It asks about online video games and then asks you to read three short essays: video games and sleep, video games and health, and video games and schoolwork. There are no pictures and no image choices. It is offered by Da Gong at SUNY Geneseo. Completing it earns the same 1 bonus point. At the end you will see a completion code to submit separately.</p>
+  </div>
+  <p>This activity is separate from the candidate-selection survey. It does not show candidate portraits, policy choices, or image comparisons, and it does not save answers in the research survey.</p>
+  <p><a class="back" href="{{ candidate_url }}">Return to the candidate-selection survey</a></p>
+  <form method="post">{% csrf_token %}
+    <button type="submit" name="nav" value="begin">Begin the alternative activity</button>
+  </form>
+
+  {% elif session.status == "complete" %}
+  <h1>Thank you</h1>
+  <div class="endbox">
+    <p>Thank you for completing this activity.</p>
+    <p>Your completion code is</p>
+    <p id="completion-code">{{ session.completion_code }}</p>
+    <button type="button" id="copy-code">Copy code</button>
+    <p id="copy-status"></p>
+    <p class="muted">Local development code. Submit it separately only after this activity is the assigned course activity. This code does not by itself grant the bonus point.</p>
+    <p class="muted">This activity is not the research study.</p>
+  </div>
+  <p><a class="back" href="{{ candidate_url }}">Return to the candidate-selection survey</a></p>
+
+  {% else %}
+  {% if session.staff %}
+  <form method="post" class="jump">{% csrf_token %}
+    <label>Section
+      <select name="target">
+        {% for item in pages %}
+        <option value="{{ forloop.counter0 }}" {% if forloop.counter0 == session.page_index %}selected{% endif %}>{{ item.title }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <button type="submit" name="nav" value="goto">Go</button>
+  </form>
+  {% endif %}
+  <h1>{{ page.title }}</h1>
+  {% for paragraph in page.intro %}<p>{{ paragraph }}</p>{% endfor %}
+  {% if page.essay %}
+  <div class="essay">{% for paragraph in page.essay %}<p>{{ paragraph }}</p>{% endfor %}</div>
+  {% endif %}
+  <form method="post">{% csrf_token %}
+    {% for question in page.questions %}
+    <div class="q">
+      <p class="stem"><span class="qid">{{ question.id }}</span> {{ question.stem }}</p>
+      {% if question.error %}<p class="error">{{ question.error }}</p>{% endif %}
+      {% if question.kind == "age" %}
+      <label>Age <input type="number" name="q_{{ question.id }}" min="{{ question.min }}" max="{{ question.max }}" value="{{ question.current|default:'' }}"></label> years
+      {% elif question.kind == "scale" %}
+      <div class="scale">
+        <span>{{ question.left }}</span>
+        <div class="pts">
+          {% for point in question.points %}
+          <label><input type="radio" name="q_{{ question.id }}" value="{{ point.value }}" {% if point.selected %}checked{% endif %}> {{ point.value }}</label>
+          {% endfor %}
+        </div>
+        <span>{{ question.right }}</span>
+      </div>
+      {% else %}
+        {% for option in question.options %}
+        <label class="opt"><input type="{% if question.kind == 'check' %}checkbox{% else %}radio{% endif %}" name="q_{{ question.id }}" value="{{ option.value }}" {% if option.selected %}checked{% endif %}> {{ option.label }}</label>
+        {% endfor %}
+      {% endif %}
+    </div>
+    {% endfor %}
+    <button type="submit" name="nav" value="next">{% if is_last %}Finish{% else %}Next{% endif %}</button>
+  </form>
+  {% endif %}
+</div>
+<script>
+var copy = document.getElementById("copy-code");
+if (copy) {
+  copy.addEventListener("click", function () {
+    var text = document.getElementById("completion-code").textContent;
+    var status = document.getElementById("copy-status");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { status.textContent = "Copied."; }, function () { status.textContent = "Select the code and copy it manually."; });
+    } else {
+      status.textContent = "Select the code and copy it manually.";
+    }
+  });
+}
+</script>
+</body>
+</html>

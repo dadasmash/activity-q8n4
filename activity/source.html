@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternative activity — online video games</title>
+<style>
+  :root{--ink:#1c2433;--muted:#6b7280;--line:#e2e6ee;--bg:#eef1f6;--accent:#0f6b4c;--accentbg:#e7f6ef;--cardline:#cdd4e2;}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);margin:0;line-height:1.5;font-size:15px;}
+  .shell{max-width:880px;margin:0 auto;padding:18px 16px 40px;}
+  .banner{background:#e7f6ef;border:1px solid #b7dfc8;border-radius:10px;padding:10px 14px;font-size:13px;color:#1d4a36;margin-bottom:12px;}
+  .page{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 22px 18px;margin:0 0 18px;}
+  h1{font-size:22px;margin:0 0 8px;} h2{font-size:18px;margin:0 0 8px;} p{margin:8px 0;}
+  .muted{color:var(--muted);font-size:13px;}
+  .q{margin:16px 0 10px;} .qstem{font-weight:650;margin-bottom:8px;}
+  .qid{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--accent);border-radius:6px;padding:1px 7px;margin-right:6px;}
+  label.opt{display:block;border:1px solid var(--cardline);border-radius:8px;padding:8px 10px 8px 12px;margin:6px 0;cursor:pointer;background:#fcfdff;}
+  label.opt:hover{border-color:#8fbfa8;background:var(--accentbg);}
+  label.opt:has(input:checked){border-color:var(--accent);background:var(--accentbg);}
+  label.opt input{margin-right:8px;}
+  .scale{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 12px;}
+  .scale .lab{flex:1 1 140px;font-size:13px;color:#334;} .scale .lab.r{text-align:right;}
+  .pts{display:flex;gap:5px;}
+  .pts label{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border:1px solid var(--cardline);border-radius:7px;cursor:pointer;font-size:13px;background:#fff;}
+  .pts label:has(input:checked){background:var(--accent);color:#fff;border-color:var(--accent);}
+  .pts input{position:absolute;opacity:0;pointer-events:none;}
+  .essay{font-size:15.5px;line-height:1.65;}
+  .essay p{margin:0 0 12px;}
+  .endbox{background:#f7faf8;border:1px solid var(--line);border-radius:10px;padding:12px 14px;}
+  code{font-size:16px;}
+</style>
+</head>
+<body>
+<div class="shell">
+<h1>Alternative activity for course credit</h1>
+<div class="banner">This questionnaire is the alternative activity for students who choose not to take part in the research study. It asks about online video games and then asks you to read three short essays: video games and sleep, video games and health, and video games and schoolwork. There are no pictures and no image choices. It is offered by Da Gong at SUNY Geneseo. Completing it earns the same 1 bonus point. At the end you will see a completion code to submit separately.</div>
+
+<section class="page">
+  <h2>Before you start</h2>
+  <div class="q">
+    <div class="qstem"><span class="qid">A1</span>To show that you are reading, please select <b>Blue team</b>.</div>
+    <label class="opt"><input type="radio" name="a1" value="1"> Red team</label>
+    <label class="opt"><input type="radio" name="a1" value="2"> Blue team</label>
+    <label class="opt"><input type="radio" name="a1" value="3"> Green team</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">A2</span>Which of these is a piece of game equipment? Please select <b>Controller</b>.</div>
+    <label class="opt"><input type="radio" name="a2" value="1"> Notebook</label>
+    <label class="opt"><input type="radio" name="a2" value="2"> Controller</label>
+    <label class="opt"><input type="radio" name="a2" value="3"> Backpack</label>
+    <label class="opt"><input type="radio" name="a2" value="4"> Calendar</label>
+    <label class="opt"><input type="radio" name="a2" value="5"> Umbrella</label>
+    <label class="opt"><input type="radio" name="a2" value="6"> Key ring</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">A3</span>Which of these is worn while playing? Please select <b>Headset</b>.</div>
+    <label class="opt"><input type="radio" name="a3" value="1"> Scarf</label>
+    <label class="opt"><input type="radio" name="a3" value="2"> Headset</label>
+    <label class="opt"><input type="radio" name="a3" value="3"> Apron</label>
+    <label class="opt"><input type="radio" name="a3" value="4"> Belt</label>
+    <label class="opt"><input type="radio" name="a3" value="5"> Glove</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">A4</span>To show that you are reading, please select <b>Pause</b>.</div>
+    <label class="opt"><input type="radio" name="a4" value="1"> Start</label>
+    <label class="opt"><input type="radio" name="a4" value="2"> Save</label>
+    <label class="opt"><input type="radio" name="a4" value="3"> Pause</label>
+    <label class="opt"><input type="radio" name="a4" value="4"> Quit</label>
+  </div>
+</section>
+
+<section class="page">
+  <h2>About you</h2>
+  <div class="q">
+    <div class="qstem"><span class="qid">B1</span>What is your age?</div>
+    <input type="number" name="age" min="18" max="99" style="width:90px;padding:6px 8px;border:1px solid var(--cardline);border-radius:6px;"> years
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B2</span>What is your gender?</div>
+    <label class="opt"><input type="radio" name="b2" value="m"> Male</label>
+    <label class="opt"><input type="radio" name="b2" value="f"> Female</label>
+    <label class="opt"><input type="radio" name="b2" value="o"> Other gender identities</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B3</span>What year are you in school?</div>
+    <label class="opt"><input type="radio" name="b3" value="1"> First year</label>
+    <label class="opt"><input type="radio" name="b3" value="2"> Second year</label>
+    <label class="opt"><input type="radio" name="b3" value="3"> Third year</label>
+    <label class="opt"><input type="radio" name="b3" value="4"> Fourth year or later</label>
+    <label class="opt"><input type="radio" name="b3" value="5"> Not an undergraduate</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B4</span>On a typical weekday, about how many hours of free time do you have outside class and work?</div>
+    <label class="opt"><input type="radio" name="b4" value="1"> Less than 1 hour</label>
+    <label class="opt"><input type="radio" name="b4" value="2"> 1–2 hours</label>
+    <label class="opt"><input type="radio" name="b4" value="3"> 3–4 hours</label>
+    <label class="opt"><input type="radio" name="b4" value="4"> 5 or more hours</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B5</span>Where do you live during the school year?</div>
+    <label class="opt"><input type="radio" name="b5" value="1"> On campus</label>
+    <label class="opt"><input type="radio" name="b5" value="2"> Off campus, with other students</label>
+    <label class="opt"><input type="radio" name="b5" value="3"> With family</label>
+    <label class="opt"><input type="radio" name="b5" value="4"> Somewhere else</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B6</span>Are you working for pay this semester?</div>
+    <label class="opt"><input type="radio" name="b6" value="0"> No</label>
+    <label class="opt"><input type="radio" name="b6" value="1"> Yes, 1–10 hours a week</label>
+    <label class="opt"><input type="radio" name="b6" value="2"> Yes, 11–20 hours a week</label>
+    <label class="opt"><input type="radio" name="b6" value="3"> Yes, more than 20 hours a week</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B7</span>How do you usually attend class?</div>
+    <label class="opt"><input type="radio" name="b7" value="1"> In person, and I walk</label>
+    <label class="opt"><input type="radio" name="b7" value="2"> In person, and I take a bus or a car</label>
+    <label class="opt"><input type="radio" name="b7" value="3"> Mostly online</label>
+    <label class="opt"><input type="radio" name="b7" value="4"> A mix of in person and online</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">B8</span>On a typical weekend day, about how many hours of free time do you have?</div>
+    <label class="opt"><input type="radio" name="b8" value="1"> Less than 2 hours</label>
+    <label class="opt"><input type="radio" name="b8" value="2"> 2–4 hours</label>
+    <label class="opt"><input type="radio" name="b8" value="3"> 5–8 hours</label>
+    <label class="opt"><input type="radio" name="b8" value="4"> More than 8 hours</label>
+  </div>
+</section>
+
+<section class="page">
+  <h2>How you play</h2>
+  <div class="q">
+    <div class="qstem"><span class="qid">C1</span>Do you play online video games?</div>
+    <label class="opt"><input type="radio" name="c1" value="1"> Yes, regularly</label>
+    <label class="opt"><input type="radio" name="c1" value="2"> Yes, sometimes</label>
+    <label class="opt"><input type="radio" name="c1" value="3"> I used to, but not now</label>
+    <label class="opt"><input type="radio" name="c1" value="4"> No</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C2</span>In a typical week, about how many hours do you spend on video games?</div>
+    <label class="opt"><input type="radio" name="c2" value="0"> None</label>
+    <label class="opt"><input type="radio" name="c2" value="1"> Less than 1 hour</label>
+    <label class="opt"><input type="radio" name="c2" value="2"> 1–3 hours</label>
+    <label class="opt"><input type="radio" name="c2" value="3"> 4–7 hours</label>
+    <label class="opt"><input type="radio" name="c2" value="4"> 8–14 hours</label>
+    <label class="opt"><input type="radio" name="c2" value="5"> 15 hours or more</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C3</span>Where do you play most often? Select all that apply.</div>
+    <label class="opt"><input type="checkbox" name="c3" value="phone"> Phone or tablet</label>
+    <label class="opt"><input type="checkbox" name="c3" value="pc"> Computer</label>
+    <label class="opt"><input type="checkbox" name="c3" value="console"> Console</label>
+    <label class="opt"><input type="checkbox" name="c3" value="none"> I do not play</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C4</span>Which kinds of games do you enjoy most? Select all that apply.</div>
+    <label class="opt"><input type="checkbox" name="c4" value="puzzle"> Puzzle or casual</label>
+    <label class="opt"><input type="checkbox" name="c4" value="sport"> Sports or racing</label>
+    <label class="opt"><input type="checkbox" name="c4" value="action"> Action or adventure</label>
+    <label class="opt"><input type="checkbox" name="c4" value="strategy"> Strategy or simulation</label>
+    <label class="opt"><input type="checkbox" name="c4" value="multi"> Team or competitive online games</label>
+    <label class="opt"><input type="checkbox" name="c4" value="none"> None of these</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C5</span>Who do you usually play with?</div>
+    <label class="opt"><input type="radio" name="c5" value="1"> By myself</label>
+    <label class="opt"><input type="radio" name="c5" value="2"> Friends I know offline</label>
+    <label class="opt"><input type="radio" name="c5" value="3"> People I know only online</label>
+    <label class="opt"><input type="radio" name="c5" value="4"> A mix</label>
+    <label class="opt"><input type="radio" name="c5" value="5"> I do not play</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C6</span>About how much money did you spend on games, subscriptions, or in-game items in the past year?</div>
+    <label class="opt"><input type="radio" name="c6" value="0"> Nothing</label>
+    <label class="opt"><input type="radio" name="c6" value="1"> $1–$25</label>
+    <label class="opt"><input type="radio" name="c6" value="2"> $26–$100</label>
+    <label class="opt"><input type="radio" name="c6" value="3"> $101–$250</label>
+    <label class="opt"><input type="radio" name="c6" value="4"> More than $250</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C7</span>Playing video games is a good way for me to relax.</div>
+    <div class="scale"><span class="lab">Strongly disagree</span><div class="pts" data-name="c7"></div><span class="lab r">Strongly agree</span></div>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C8</span>I lose track of time when I play.</div>
+    <div class="scale"><span class="lab">Strongly disagree</span><div class="pts" data-name="c8"></div><span class="lab r">Strongly agree</span></div>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C9</span>About how long have you been playing video games?</div>
+    <label class="opt"><input type="radio" name="c9" value="0"> I have not played</label>
+    <label class="opt"><input type="radio" name="c9" value="1"> Less than 1 year</label>
+    <label class="opt"><input type="radio" name="c9" value="2"> 1–3 years</label>
+    <label class="opt"><input type="radio" name="c9" value="3"> 4–8 years</label>
+    <label class="opt"><input type="radio" name="c9" value="4"> More than 8 years</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C10</span>When do you usually play? Select all that apply.</div>
+    <label class="opt"><input type="checkbox" name="c10" value="morning"> Morning</label>
+    <label class="opt"><input type="checkbox" name="c10" value="afternoon"> Afternoon</label>
+    <label class="opt"><input type="checkbox" name="c10" value="evening"> Evening</label>
+    <label class="opt"><input type="checkbox" name="c10" value="late"> After midnight</label>
+    <label class="opt"><input type="checkbox" name="c10" value="none"> I do not play</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C11</span>Do you use a headset or a microphone when you play?</div>
+    <label class="opt"><input type="radio" name="c11" value="1"> Yes, often</label>
+    <label class="opt"><input type="radio" name="c11" value="2"> Sometimes</label>
+    <label class="opt"><input type="radio" name="c11" value="3"> No</label>
+    <label class="opt"><input type="radio" name="c11" value="4"> I do not play</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C12</span>Do you play ranked or competitive modes?</div>
+    <label class="opt"><input type="radio" name="c12" value="1"> Yes, regularly</label>
+    <label class="opt"><input type="radio" name="c12" value="2"> Sometimes</label>
+    <label class="opt"><input type="radio" name="c12" value="3"> No, I play casually</label>
+    <label class="opt"><input type="radio" name="c12" value="4"> I do not play</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C13</span>I play to spend time with friends.</div>
+    <div class="scale"><span class="lab">Strongly disagree</span><div class="pts" data-name="c13"></div><span class="lab r">Strongly agree</span></div>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C14</span>I play to pass time between classes.</div>
+    <div class="scale"><span class="lab">Strongly disagree</span><div class="pts" data-name="c14"></div><span class="lab r">Strongly agree</span></div>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C15</span>I feel restless if I cannot play for several days.</div>
+    <div class="scale"><span class="lab">Strongly disagree</span><div class="pts" data-name="c15"></div><span class="lab r">Strongly agree</span></div>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">C16</span>I check game messages or updates even when I am not playing.</div>
+    <div class="scale"><span class="lab">Strongly disagree</span><div class="pts" data-name="c16"></div><span class="lab r">Strongly agree</span></div>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Reading 1 — Video games and sleep</h2>
+  <p class="muted">Read the essay, then answer the questions. The questions ask what the essay says.</p>
+  <div class="essay">
+    <p>Most people need a regular block of sleep in order to think clearly the next day. Video games can cut into that block in two different ways. The first is time. A match that starts late can still be going an hour later, and the minutes spent in the game are minutes that are not spent asleep. The second is alertness. A game that is fast, loud, or competitive asks the player to react, plan, and care about the result. Heart rate and attention can stay high after the screen is turned off. A person who feels tired but still wide awake is often in that state: the body is ready to keep playing even though the clock says it is time for bed.</p>
+    <p>Light matters as well. In the evening, a darker room is one signal that helps many people feel sleepy. A bright screen held close to the face works in the other direction. It does not affect every person by the same amount, and a dim screen is not the same as a bright one. Playing in a dark room with the display turned all the way up is still a poor setup for falling asleep soon afterward.</p>
+    <p>The kind of game matters too. A slow puzzle played for fifteen minutes in the late afternoon is not the same habit as a ranked team match played after midnight. The afternoon game ends while there is still time to eat, talk, and wind down. The midnight match often ends with one more game, because the last result felt unfinished. That extra game is how a bedtime drifts later across a week. The next morning, short sleep can show up as slower reading, a shorter temper, and more difficulty staying with a lecture.</p>
+    <p>People who play games can still sleep well. Many players keep a steady schedule and feel fine. Sleep is more likely to change when the session is long, late, or hard to leave. A practical test is ordinary. If you are still awake half an hour or more after you meant to stop, the session was too late or too exciting for that hour.</p>
+    <p>A few habits follow from the same points. Decide the last match before you start, not after a loss. Leave a quiet gap between the game and bed, with the screen out of your hands. Lower the brightness if you play in the evening. Keep the exciting games earlier, and keep the last part of the night for something calm. These are general suggestions for students, not a medical diagnosis. A person who lies awake most nights, or who feels exhausted most days, should talk with a doctor or with campus health services rather than trying to solve it only by changing games.</p>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R1</span>According to the essay, in which two ways can games cut into sleep?</div>
+    <label class="opt"><input type="radio" name="r1" value="1"> They take time that could have been spent asleep, and they can leave a person alert.</label>
+    <label class="opt"><input type="radio" name="r1" value="2"> They change the nutrition of a meal, and they remove the need for sleep.</label>
+    <label class="opt"><input type="radio" name="r1" value="3"> They affect only people who play a short puzzle in the afternoon.</label>
+    <label class="opt"><input type="radio" name="r1" value="4"> They make every player fall asleep faster.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R2</span>What does the essay say about a bright screen in a dark room?</div>
+    <label class="opt"><input type="radio" name="r2" value="1"> It can work against feeling sleepy, and it does not affect every person by the same amount.</label>
+    <label class="opt"><input type="radio" name="r2" value="2"> It has the same effect on every person.</label>
+    <label class="opt"><input type="radio" name="r2" value="3"> It helps sleep because it replaces the room light.</label>
+    <label class="opt"><input type="radio" name="r2" value="4"> The essay says screen brightness is unrelated to the evening.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R3</span>Which session does the essay describe as the one that often pushes bedtime later?</div>
+    <label class="opt"><input type="radio" name="r3" value="1"> A ranked match started after midnight, followed by one more game.</label>
+    <label class="opt"><input type="radio" name="r3" value="2"> A fifteen-minute puzzle in the late afternoon.</label>
+    <label class="opt"><input type="radio" name="r3" value="3"> A game that ends with time left to eat and wind down.</label>
+    <label class="opt"><input type="radio" name="r3" value="4"> A game played with the brightness lowered and a stopping time chosen in advance.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R4</span>What does the essay say a person who lies awake most nights should do?</div>
+    <label class="opt"><input type="radio" name="r4" value="1"> Talk with a doctor or with campus health services.</label>
+    <label class="opt"><input type="radio" name="r4" value="2"> Solve it only by changing which game they play.</label>
+    <label class="opt"><input type="radio" name="r4" value="3"> Play one more match and keep the screen at full brightness.</label>
+    <label class="opt"><input type="radio" name="r4" value="4"> Treat the essay as a personal medical diagnosis.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R5</span>What practical test does the essay give for a session that was too late?</div>
+    <label class="opt"><input type="radio" name="r5" value="1"> You are still awake half an hour or more after you meant to stop.</label>
+    <label class="opt"><input type="radio" name="r5" value="2"> You finished a fifteen-minute puzzle in the afternoon.</label>
+    <label class="opt"><input type="radio" name="r5" value="3"> You lowered the brightness before playing.</label>
+    <label class="opt"><input type="radio" name="r5" value="4"> You felt sleepy as soon as the screen turned off.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R6</span>When does the essay say to decide which match is the last one?</div>
+    <label class="opt"><input type="radio" name="r6" value="1"> Before you start, not after a loss.</label>
+    <label class="opt"><input type="radio" name="r6" value="2"> After you lose, so you can win one more.</label>
+    <label class="opt"><input type="radio" name="r6" value="3"> Only after midnight.</label>
+    <label class="opt"><input type="radio" name="r6" value="4"> The essay says not to decide at all.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R7</span>The next morning, short sleep can show up as which of these?</div>
+    <label class="opt"><input type="radio" name="r7" value="1"> Slower reading, a shorter temper, and more difficulty staying with a lecture.</label>
+    <label class="opt"><input type="radio" name="r7" value="2"> A better memory for the lecture.</label>
+    <label class="opt"><input type="radio" name="r7" value="3"> No change of any kind.</label>
+    <label class="opt"><input type="radio" name="r7" value="4"> An automatic improvement in mood.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">R8</span>What does the essay say about players who keep a steady schedule?</div>
+    <label class="opt"><input type="radio" name="r8" value="1"> They can still sleep well. Sleep is more likely to change when a session is long, late, or hard to leave.</label>
+    <label class="opt"><input type="radio" name="r8" value="2"> Anyone who plays will sleep badly.</label>
+    <label class="opt"><input type="radio" name="r8" value="3"> A steady schedule makes sleep worse.</label>
+    <label class="opt"><input type="radio" name="r8" value="4"> Only afternoon puzzle games can disturb sleep.</label>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Reading 2 — Video games and health</h2>
+  <p class="muted">Read the essay, then answer the questions. The questions ask what the essay says.</p>
+  <div class="essay">
+    <p>A video game is not a sport, and it is not a meal. The everyday health questions around games are mostly questions about what a long session replaces and about how the body is positioned while it happens.</p>
+    <p>The most common issue is staying still. In a typical online game the player sits, looks at a nearby screen, and repeats small movements of the hands. An hour of that is ordinary. Several hours without standing up is when the neck, the lower back, the wrists, and the eyes start to feel tired. The screen is often below eye level, so the head tips forward. The wrists bend where they rest on the edge of a desk. Neither position is a problem for a few minutes. Both become tiring when they last a whole evening.</p>
+    <p>Eyes get tired for a related reason. They hold a near focus, and people blink less while they concentrate. The result can be dryness, a mild headache, or blurred vision that clears after a break. A simple habit is to look up on a schedule. About every twenty minutes, look at something across the room for about twenty seconds, blink on purpose, and stand up at the same time. That break helps the back as well as the eyes. It is a pause, not a workout, and it is enough to interrupt the longest stretches of sitting.</p>
+    <p>Games are not all the same. Some ask the player to move, dance, or use the whole body. Those sessions raise the heart rate and are closer to light activity. A seated strategy game does not. Replacing a walk with a seated session, day after day, is the change that matters for fitness. Adding a game on top of an otherwise active day is a different pattern. The game itself does not decide which pattern a person is in. The rest of the day does.</p>
+    <p>Food and drink sit beside the session. It is easy to skip a meal, or to keep a sugary drink at the desk, because pausing feels costly. Thirst and an empty stomach then get blamed on the game. A glass of water within reach, and a real stop for food, keep those habits separate from the game.</p>
+    <p>Mood belongs in the same picture. Playing with friends can be a normal way to spend time and to feel less alone. A hard loss, or a long winning or losing streak, can also leave a person tense, especially when the game offers another round immediately. Irritability at the moment of stopping is a clue about the length of the session. Pain is a louder clue. Numb fingers, a headache that arrives with the session, or pain that is still there the next day are reasons to stop. If they continue, they are reasons to ask a clinician.</p>
+    <p>The practical list is short. Put the screen near eye level. Support the forearms. Stand and look across the room between matches. Drink water. Stop when something hurts. Keep the longest sessions from taking the place of sleep, meals, and time outside. This essay describes common patterns for students. It is not personal medical advice.</p>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H1</span>What does the essay call the most common everyday issue?</div>
+    <label class="opt"><input type="radio" name="h1" value="1"> Staying still for a long time.</label>
+    <label class="opt"><input type="radio" name="h1" value="2"> Playing only games that use the whole body.</label>
+    <label class="opt"><input type="radio" name="h1" value="3"> Drinking water during a match.</label>
+    <label class="opt"><input type="radio" name="h1" value="4"> Using a game in place of medical care.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H2</span>Which break does the essay describe?</div>
+    <label class="opt"><input type="radio" name="h2" value="1"> About every twenty minutes, look across the room for about twenty seconds and stand up.</label>
+    <label class="opt"><input type="radio" name="h2" value="2"> A full workout that replaces the game.</label>
+    <label class="opt"><input type="radio" name="h2" value="3"> Looking more closely at the screen without blinking.</label>
+    <label class="opt"><input type="radio" name="h2" value="4"> Playing one more match without standing.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H3</span>How does the essay compare a seated game with a movement game?</div>
+    <label class="opt"><input type="radio" name="h3" value="1"> A movement game is closer to light activity. A seated game is not.</label>
+    <label class="opt"><input type="radio" name="h3" value="2"> The two have the same effect on heart rate.</label>
+    <label class="opt"><input type="radio" name="h3" value="3"> Both count as a walk.</label>
+    <label class="opt"><input type="radio" name="h3" value="4"> The essay says every game is harmful.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H4</span>What does the essay say about numb fingers, a headache that comes with play, or pain the next day?</div>
+    <label class="opt"><input type="radio" name="h4" value="1"> They are reasons to stop, and to ask a clinician if they continue.</label>
+    <label class="opt"><input type="radio" name="h4" value="2"> They are reasons to finish the session anyway.</label>
+    <label class="opt"><input type="radio" name="h4" value="3"> They are reasons to raise the screen brightness.</label>
+    <label class="opt"><input type="radio" name="h4" value="4"> They are reasons to skip the next meal.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H5</span>Why does the essay say the head tips forward?</div>
+    <label class="opt"><input type="radio" name="h5" value="1"> The screen is often below eye level.</label>
+    <label class="opt"><input type="radio" name="h5" value="2"> The player is standing and looking across the room.</label>
+    <label class="opt"><input type="radio" name="h5" value="3"> The player is dancing.</label>
+    <label class="opt"><input type="radio" name="h5" value="4"> The essay says posture never changes.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H6</span>Why do eyes get tired, according to the essay?</div>
+    <label class="opt"><input type="radio" name="h6" value="1"> They hold a near focus, and people blink less while they concentrate.</label>
+    <label class="opt"><input type="radio" name="h6" value="2"> They look across the room for the whole session.</label>
+    <label class="opt"><input type="radio" name="h6" value="3"> Standing up makes vision worse.</label>
+    <label class="opt"><input type="radio" name="h6" value="4"> Drinking water blurs the screen.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H7</span>What does the essay say about skipping a meal or keeping a sugary drink at the desk?</div>
+    <label class="opt"><input type="radio" name="h7" value="1"> Those habits can get blamed on the game. Water nearby, and a real stop for food, keep them separate.</label>
+    <label class="opt"><input type="radio" name="h7" value="2"> The game itself changes the nutrition of the food.</label>
+    <label class="opt"><input type="radio" name="h7" value="3"> Pausing for food makes thirst worse.</label>
+    <label class="opt"><input type="radio" name="h7" value="4"> The essay says players should skip meals.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">H8</span>Which item is on the essay’s practical list?</div>
+    <label class="opt"><input type="radio" name="h8" value="1"> Put the screen near eye level, support the forearms, and stop when something hurts.</label>
+    <label class="opt"><input type="radio" name="h8" value="2"> Keep the screen below the desk and play through pain.</label>
+    <label class="opt"><input type="radio" name="h8" value="3"> Replace meals and sleep with the longest session.</label>
+    <label class="opt"><input type="radio" name="h8" value="4"> Treat the essay as personal medical advice.</label>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Reading 3 — Video games and schoolwork</h2>
+  <p class="muted">Read the essay, then answer the questions. The questions ask what the essay says.</p>
+  <div class="essay">
+    <p>College work and video games often use the same hours, the same chair, and the same screen. The useful question is which one starts first, and whether the game has a stopping point.</p>
+    <p>A short break can help a person return to a reading. Standing up, getting water, or playing a quiet round for a few minutes is a pause. A match that continues until the assignment is forgotten is a replacement. The difference is the plan. “I will play for fifteen minutes and then go back” is a break. “I will play until I win” can use the rest of the evening, because a loss invites one more try and a win invites one more try as well.</p>
+    <p>Games are built to offer the next round immediately. Homework rarely does that. A chapter does not flash a button that says continue. A student who leaves a game to start reading has to supply the stopping point that the game does not provide. That stop is easier to keep before the first match than after the third.</p>
+    <p>Doing both at once is a weaker plan than it feels. A voice chat, a stream, or a match on a second screen still asks for attention. Reading a page while listening for a teammate’s call usually means the page is only half read, and the call is only half heard. The essay treats this as split attention. It does not count as extra study time.</p>
+    <p>The order matters more than a ban. Some students finish a defined piece of work and then play. The piece has to be specific: one problem set, one section, or a set number of pages, rather than “study” in general. The game then marks the end of that piece. Other students play first and leave the work for later, when they are more tired and the deadline is closer. Both patterns exist. The second one is the pattern that most often collides with sleep, because the work moves into the late hours described in the essay on sleep.</p>
+    <p>Watching other people play is still part of the same block of time. A stream can teach a game, and it can also fill the hour that was meant for an assignment. The screen is doing the playing, but the evening is still gone.</p>
+    <p>A few ordinary steps follow. Put the game and the group chat out of reach until the defined piece of work is done. Keep the first session of the day for the class that is due soonest. Use a timer if a break is real, and stop when it ends. Weekend afternoons can hold longer sessions, because the next morning is less crowded, but a Sunday night match can still push Monday’s reading aside. This essay is about planning a student’s evening. It does not say that people who play games do worse in school. It says the hours are shared, and the order is a choice.</p>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W1</span>How does the essay tell a break from a replacement?</div>
+    <label class="opt"><input type="radio" name="w1" value="1"> A break is a short planned pause. A replacement continues until the assignment is forgotten.</label>
+    <label class="opt"><input type="radio" name="w1" value="2"> Any game is a break, no matter how long it lasts.</label>
+    <label class="opt"><input type="radio" name="w1" value="3"> Homework is the break, and the game is always the work.</label>
+    <label class="opt"><input type="radio" name="w1" value="4"> The essay says there is no difference.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W2</span>Why is the stopping point easier before the first match?</div>
+    <label class="opt"><input type="radio" name="w2" value="1"> The game offers the next round immediately, and the student has to supply the stop.</label>
+    <label class="opt"><input type="radio" name="w2" value="2"> A chapter flashes a continue button.</label>
+    <label class="opt"><input type="radio" name="w2" value="3"> The third match is always shorter than the first.</label>
+    <label class="opt"><input type="radio" name="w2" value="4"> The essay says games end themselves after one round.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W3</span>What does the essay say about reading while a voice chat or another match is on?</div>
+    <label class="opt"><input type="radio" name="w3" value="1"> Attention is split. The page and the call are each only partly attended, and this is not extra study time.</label>
+    <label class="opt"><input type="radio" name="w3" value="2"> Two screens double the amount of studying.</label>
+    <label class="opt"><input type="radio" name="w3" value="3"> A voice chat has no effect on reading.</label>
+    <label class="opt"><input type="radio" name="w3" value="4"> The essay recommends a match on a second screen during every reading.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W4</span>What kind of work goal does the essay describe before playing?</div>
+    <label class="opt"><input type="radio" name="w4" value="1"> A specific piece, such as one problem set, one section, or a set number of pages.</label>
+    <label class="opt"><input type="radio" name="w4" value="2"> The general word “study,” with no set task.</label>
+    <label class="opt"><input type="radio" name="w4" value="3"> Playing until a win, and then starting the reading.</label>
+    <label class="opt"><input type="radio" name="w4" value="4"> Watching a stream instead of naming any task.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W5</span>Which pattern does the essay say most often collides with sleep?</div>
+    <label class="opt"><input type="radio" name="w5" value="1"> Playing first and leaving the work for later, so the work moves into the late hours.</label>
+    <label class="opt"><input type="radio" name="w5" value="2"> Finishing a defined piece of work and then playing.</label>
+    <label class="opt"><input type="radio" name="w5" value="3"> Using a timer and stopping when the break ends.</label>
+    <label class="opt"><input type="radio" name="w5" value="4"> Doing the soonest assignment in the first session of the day.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W6</span>What does the essay say about watching other people play?</div>
+    <label class="opt"><input type="radio" name="w6" value="1"> A stream can teach a game, and it can also fill the hour that was meant for an assignment.</label>
+    <label class="opt"><input type="radio" name="w6" value="2"> A stream returns the evening to the assignment.</label>
+    <label class="opt"><input type="radio" name="w6" value="3"> Watching does not use any time.</label>
+    <label class="opt"><input type="radio" name="w6" value="4"> A stream counts as finished homework.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W7</span>What does the essay say about games and school performance?</div>
+    <label class="opt"><input type="radio" name="w7" value="1"> It does not say that people who play do worse in school. It says the hours are shared, and the order is a choice.</label>
+    <label class="opt"><input type="radio" name="w7" value="2"> It says every student who plays will earn lower grades.</label>
+    <label class="opt"><input type="radio" name="w7" value="3"> It says games should be banned.</label>
+    <label class="opt"><input type="radio" name="w7" value="4"> It says the order of work and play does not matter.</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">W8</span>Which step does the essay list?</div>
+    <label class="opt"><input type="radio" name="w8" value="1"> Keep the game out of reach until a defined piece of work is done, and use a timer for a real break.</label>
+    <label class="opt"><input type="radio" name="w8" value="2"> Start every evening with a match and leave reading for after midnight.</label>
+    <label class="opt"><input type="radio" name="w8" value="3"> Keep a Sunday night match in the middle of Monday’s reading.</label>
+    <label class="opt"><input type="radio" name="w8" value="4"> Leave the group chat open during the assignment.</label>
+  </div>
+</section>
+
+<section class="page">
+  <h2>One playing session</h2>
+  <p>Think about the last time you played a video game, or imagine a half-hour session of a game you know. Rate that session.</p>
+  <div class="q"><div class="qstem"><span class="qid">S1</span>How fun was it?</div><div class="scale"><span class="lab">Not fun</span><div class="pts" data-name="s1"></div><span class="lab r">Very fun</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S2</span>How difficult was it?</div><div class="scale"><span class="lab">Very easy</span><div class="pts" data-name="s2"></div><span class="lab r">Very hard</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S3</span>How fair did the rules feel?</div><div class="scale"><span class="lab">Not fair</span><div class="pts" data-name="s3"></div><span class="lab r">Very fair</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S4</span>How social was it?</div><div class="scale"><span class="lab">Entirely alone</span><div class="pts" data-name="s4"></div><span class="lab r">Very social</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S5</span>How frustrating was it?</div><div class="scale"><span class="lab">Not at all</span><div class="pts" data-name="s5"></div><span class="lab r">Very frustrating</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S6</span>How likely are you to play again this week?</div><div class="scale"><span class="lab">Not likely</span><div class="pts" data-name="s6"></div><span class="lab r">Very likely</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S7</span>How long did the session feel?</div><div class="scale"><span class="lab">Very short</span><div class="pts" data-name="s7"></div><span class="lab r">Very long</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S8</span>How tired did you feel afterward?</div><div class="scale"><span class="lab">Not tired</span><div class="pts" data-name="s8"></div><span class="lab r">Very tired</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S9</span>How much did you care about the result?</div><div class="scale"><span class="lab">Not at all</span><div class="pts" data-name="s9"></div><span class="lab r">A great deal</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S10</span>How easy was it to stop?</div><div class="scale"><span class="lab">Very hard to stop</span><div class="pts" data-name="s10"></div><span class="lab r">Very easy to stop</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S11</span>Afterward, how ready were you to do something else?</div><div class="scale"><span class="lab">Not ready</span><div class="pts" data-name="s11"></div><span class="lab r">Very ready</span></div></div>
+  <div class="q"><div class="qstem"><span class="qid">S12</span>How likely are you to recommend that game to a friend?</div><div class="scale"><span class="lab">Not likely</span><div class="pts" data-name="s12"></div><span class="lab r">Very likely</span></div></div>
+</section>
+
+<section class="page">
+  <h2>A few last questions</h2>
+  <div class="q">
+    <div class="qstem"><span class="qid">D1</span>I set a time limit for myself before I start playing.</div>
+    <label class="opt"><input type="radio" name="d1" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d1" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d1" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d1" value="4"> Often</label>
+    <label class="opt"><input type="radio" name="d1" value="5"> Always</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D2</span>Playing games gets in the way of sleep.</div>
+    <label class="opt"><input type="radio" name="d2" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d2" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d2" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d2" value="4"> Often</label>
+    <label class="opt"><input type="radio" name="d2" value="5"> Very often</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D3</span>I watch other people play games online, for example streams or clips.</div>
+    <label class="opt"><input type="radio" name="d3" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d3" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d3" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d3" value="4"> Often</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D4</span>If a game asks me to pay to continue, I usually stop.</div>
+    <label class="opt"><input type="radio" name="d4" value="1"> Yes</label>
+    <label class="opt"><input type="radio" name="d4" value="2"> No</label>
+    <label class="opt"><input type="radio" name="d4" value="3"> It depends</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D5</span>I finish a set piece of schoolwork before I start a game.</div>
+    <label class="opt"><input type="radio" name="d5" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d5" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d5" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d5" value="4"> Often</label>
+    <label class="opt"><input type="radio" name="d5" value="5"> Always</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D6</span>I play, or watch a stream, while a class reading or lecture is on.</div>
+    <label class="opt"><input type="radio" name="d6" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d6" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d6" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d6" value="4"> Often</label>
+    <label class="opt"><input type="radio" name="d6" value="5"> Very often</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D7</span>I mute game messages while I am studying.</div>
+    <label class="opt"><input type="radio" name="d7" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d7" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d7" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d7" value="4"> Often</label>
+    <label class="opt"><input type="radio" name="d7" value="5"> Always</label>
+  </div>
+  <div class="q">
+    <div class="qstem"><span class="qid">D8</span>Playing games gets in the way of schoolwork.</div>
+    <label class="opt"><input type="radio" name="d8" value="1"> Never</label>
+    <label class="opt"><input type="radio" name="d8" value="2"> Rarely</label>
+    <label class="opt"><input type="radio" name="d8" value="3"> Sometimes</label>
+    <label class="opt"><input type="radio" name="d8" value="4"> Often</label>
+    <label class="opt"><input type="radio" name="d8" value="5"> Very often</label>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Thank you</h2>
+  <div class="endbox">
+    <p>Thank you for completing this activity.</p>
+    <p>Your completion code is <code>XXX-###-XXX</code>.</p>
+    <p class="muted">Submit this code separately for the bonus point. This activity is not the research study.</p>
+  </div>
+</section>
+</div>
+<script>
+document.querySelectorAll('.pts').forEach(el => {
+  const name = el.dataset.name;
+  for (let n = 1; n <= 7; n++) {
+    const lab = document.createElement('label');
+    lab.innerHTML = '<input type="radio" name="' + name + '" value="' + n + '">' + n;
+    el.appendChild(lab);
+  }
+});
+</script>
+</body>
+</html>
